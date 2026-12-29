@@ -16,8 +16,11 @@ The preview does not change any files. Review the proposed changes before runnin
 
 ## Portable skills
 
+Orca can discover this checkout’s portable skills through the relative symlink `.agents/skills`, which points to `skills/`. Edit the files under `skills/`.
+
 ### Writing and documentation
 
+- [architecture-decision-record](skills/architecture-decision-record/SKILL.md). Record a technical choice, the alternatives considered, and its consequences.
 - [html-report](skills/html-report/SKILL.md). Create a standalone HTML investigation or decision report using the Snarfum design system.
 - [sync-docs](skills/sync-docs/SKILL.md). Review or update documentation against what the project does.
 - [unslop](skills/unslop/SKILL.md). Cut filler and stock AI phrasing while keeping the meaning and tone.

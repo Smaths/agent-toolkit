@@ -6,6 +6,7 @@ The YAML registry is checked by `bin/check`. Declare every skill as local or imp
 
 ```yaml
 local:
+  - skills/architecture-decision-record
   - skills/commit
   - skills/recap
   - skills/sync-docs
